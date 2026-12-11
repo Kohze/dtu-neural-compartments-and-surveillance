@@ -1,0 +1,4 @@
+*.zip -text
+*.pdf -text
+*.tsv -text
+*.tex -text
