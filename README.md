@@ -2,7 +2,7 @@
 
 Robin Gounder and Samuel Schmidt
 
-[Current paper](preprint/article.pdf) · [LaTeX source](preprint/article.tex) · [Reproduction guide](preprint/README.md) · [Versioned release](https://github.com/Kohze/dtu-neural-compartments-and-surveillance/releases/tag/preprint-v1)
+[Current paper](preprint/article.pdf) · [LaTeX source](preprint/article.tex) · [Reproduction guide](preprint/README.md) · [Versioned release](https://github.com/Kohze/dtu-neural-compartments-and-surveillance/releases/tag/preprint-2026-12-29)
 
 The current manuscript, its figures and the additional analyses are in [preprint](preprint/). The release includes the print PDF, a ZIP of that directory and SHA-256 checksums. The release tag identifies the repository revision with the supporting study files. Please cite this version when using these analyses.
 
